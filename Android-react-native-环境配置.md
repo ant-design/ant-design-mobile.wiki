@@ -7,7 +7,7 @@
 5. 配置 SDK, 命令行： `android`， 在弹出的 Android SDK Manager 里安装以下：
    
    ![](https://zos.alipayobjects.com/rmsportal/pIarNuprxZyQNAB.png)
-   ![](https://zos.alipayobjects.com/rmsportal/GHxqEuMDHOcPpwJ.png)
+   ![](https://zos.alipayobjects.com/rmsportal/GsNcsBcnJoonvbY.png)
    ![](https://zos.alipayobjects.com/rmsportal/AFRjhmdZbGHrGXc.png)
 
 6. 模拟器：
