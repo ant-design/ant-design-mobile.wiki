@@ -5,14 +5,13 @@
 3. 安装 android-sdk/ndk： `brew install android-sdk android-ndk`
 4. 添加环境变量：
  `export ANDROID_HOME=/usr/local/opt/android-sdk`
+ `export ANDROID_SDK=/usr/local/opt/android-sdk`
  `export ANDROID_NDK=/usr/local/opt/android-ndk`
  至 ~/.bashrc 或 ~/.zshrc
 5. 配置 SDK, 命令行： `android`， 在弹出的 Android SDK Manager 里安装以下：
-   
-   ![](https://zos.alipayobjects.com/rmsportal/pIarNuprxZyQNAB.png)
-   ![](https://zos.alipayobjects.com/rmsportal/GsNcsBcnJoonvbY.png)
-   ![](https://zos.alipayobjects.com/rmsportal/AFRjhmdZbGHrGXc.png)
-
+  
+  ![image](https://cloud.githubusercontent.com/assets/1698185/18039467/e5821548-6dd5-11e6-97fb-f94a5ae8c5d6.png)
+  
 6. 模拟器：
    - Genymotion
    - 自己创建： 命令行 `android avd`
