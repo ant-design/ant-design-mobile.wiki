@@ -45,4 +45,4 @@ gulp.task('default', ['doublepx']);
   }));
 ```
 
-* 相关依赖请自行tnpm install。
+* 相关依赖请自行npm install。
