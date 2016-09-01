@@ -39,6 +39,7 @@ gulp.task('default', ['doublepx']);
 * `webpack.config.js`脚本新增`pxtorem`配置：
 
 ```
+  const pxtorem = require('postcss-pxtorem');
   webpackConfig.postcss.push(pxtorem({
     rootValue: 100,
     propWhiteList: [],
