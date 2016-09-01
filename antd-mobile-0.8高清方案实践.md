@@ -1,4 +1,4 @@
-* html的viewport设置 引入高清方案脚本。
+* html的viewport设置，引入高清方案脚本。
 
 ```js
  // flex模式
@@ -6,7 +6,7 @@
 flex(100, 1);</script>
 ```
 
-* 现有的less文件中的px单位做2倍处理，可以使用gulp脚本，在仓库跟目录新增gulpfile.js。
+* （新项目忽略）现有的less文件中的px单位做2倍处理，可以使用gulp脚本，在仓库跟目录新增gulpfile.js。
 
 ```
 var gulp = require('gulp');
