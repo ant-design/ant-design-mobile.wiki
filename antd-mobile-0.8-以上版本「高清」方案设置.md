@@ -1,4 +1,15 @@
-* html的viewport设置，引入高清方案脚本。
+* 用脚本设置 html 的 viewport （不要再用 html 标签自己设置）：在 html > head 里
+```html
+<!DOCTYPE html>
+<head>
+ <meta charset="utf-8" />
+ <title>title</title>
+ <script>/** 高清方案脚本 */</script>
+</head>
+<body></body>
+</html>
+```
+引入一下高清方案脚本：
 
 ```js
  // flex模式
