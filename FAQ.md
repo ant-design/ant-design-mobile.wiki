@@ -1,5 +1,6 @@
-## [iOS] Modal 中使用 input, 当 input focus 时 Modal 位置错位
-出现原因: iOS position fixed元素在键盘唤起时，fixed 将会失效，这时如果屏幕高度大于一屏，fixed 元素也会跟着主体内容滚动。
+## [iOS] fixed bug
+现象: Modal 中使用 input, 当 input focus 时 Modal 位置错位。  
+原因: iOS position fixed元素在键盘唤起时，fixed 将会失效，这时如果屏幕高度大于一屏，fixed 元素也会跟着主体内容滚动。
 
 #### 解决方法
 把会产生屏幕滚动的内容单独放到一个`postion`为`absolute`的元素 A 内, 使之在固定的容器 A 元素内滚动。fixed 元素放到容器 A 之外。示例代码：
