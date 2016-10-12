@@ -9,7 +9,8 @@
 </div>
 <!-- 注意：fixed 元素如果放在滚动容器里，会出现在滚动时消失，滚动结束又出现的问题。
  另外，fixed 元素如果在页面底部，页面拖到底再向上拖动时，fixed 元素会被空白遮挡 
- (详细 https://github.com/ant-design/ant-design-mobile/issues/307) ，解决方法是将 fixed 改变为`position: absolute` -->
+ (详细 https://github.com/ant-design/ant-design-mobile/issues/307) ，
+ 解决方法是将 fixed 改变为`position: absolute` -->
 <div className="fixed-ele"></div>
 ```
 ```css
