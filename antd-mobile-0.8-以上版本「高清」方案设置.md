@@ -1,4 +1,4 @@
-* 用脚本设置 html 的 viewport （不要再用 html 标签自己设置）：在 html > head 里
+* 用脚本设置 html 的 viewport （**不要再写 html meta 标签去设置 viewport**）：在 html > head 里
 ```html
 <!DOCTYPE html>
 <head>
@@ -9,25 +9,21 @@
 <body></body>
 </html>
 ```
-引入以下高清方案脚本：
+拷贝引入以下高清方案脚本，**请内联写到所有 css 引用之前, 否则部分安卓机有问题**（此脚本内部称为flex高清模式，支持任意等比缩放、兼容性好，其中原理请自己探索）：
 
 ```js
- // flex模式
-<script>!function(e){function t(a){if(i[a])return i[a].exports;var n=i[a]={exports:{},id:a,loaded:!1};return e[a].call(n.exports,n,n.exports,t),n.loaded=!0,n.exports}var i={};return t.m=e,t.c=i,t.p="",t(0)}([function(e,t){"use strict";Object.defineProperty(t,"__esModule",{value:!0});var i=window;t["default"]=i.flex=function(e,t){var a=e||100,n=t||1,r=i.document,o=navigator.userAgent,d=o.match(/Android[\S\s]+AppleWebkit\/(\d{3})/i),l=o.match(/U3\/((\d+|\.){5,})/i),c=l&&parseInt(l[1].split(".").join(""),10)>=80,p=navigator.appVersion.match(/(iphone|ipad|ipod)/gi),s=i.devicePixelRatio||1;p||d&&d[1]>534||c||(s=1);var u=1/s,m=r.querySelector('meta[name="viewport"]');m||(m=r.createElement("meta"),m.setAttribute("name","viewport"),r.head.appendChild(m)),m.setAttribute("content","width=device-width,user-scalable=no,initial-scale="+u+",maximum-scale="+u+",minimum-scale="+u),r.documentElement.style.fontSize=a/2*s*n+"px"},e.exports=t["default"]}]);
+!function(e){function t(a){if(i[a])return i[a].exports;var n=i[a]={exports:{},id:a,loaded:!1};return e[a].call(n.exports,n,n.exports,t),n.loaded=!0,n.exports}var i={};return t.m=e,t.c=i,t.p="",t(0)}([function(e,t){"use strict";Object.defineProperty(t,"__esModule",{value:!0});var i=window;t["default"]=i.flex=function(e,t){var a=e||100,n=t||1,r=i.document,o=navigator.userAgent,d=o.match(/Android[\S\s]+AppleWebkit\/(\d{3})/i),l=o.match(/U3\/((\d+|\.){5,})/i),c=l&&parseInt(l[1].split(".").join(""),10)>=80,p=navigator.appVersion.match(/(iphone|ipad|ipod)/gi),s=i.devicePixelRatio||1;p||d&&d[1]>534||c||(s=1);var u=1/s,m=r.querySelector('meta[name="viewport"]');m||(m=r.createElement("meta"),m.setAttribute("name","viewport"),r.head.appendChild(m)),m.setAttribute("content","width=device-width,user-scalable=no,initial-scale="+u+",maximum-scale="+u+",minimum-scale="+u),r.documentElement.style.fontSize=a/2*s*n+"px"},e.exports=t["default"]}]);
 flex(100, 1);</script>
 ```
+附未压缩的[源码链接](https://os.alipayobjects.com/rmsportal/XKeZwTvyfsCqhRfcVIAY.js)
 
-* （新项目忽略）现有的less文件中的px单位做2倍处理，可以使用gulp脚本，在仓库跟目录新增gulpfile.js。
+* 『新项目忽略』在已有的未做类似高清方案的项目 less 文件中对 px 单位做 2 倍处理，可以使用 gulp 脚本（如果不是使用 gulp，则推荐使用 webpack，相应配置方法见下条），在 gulpfile.js 加入以下代码：
 
-```
+```js
 var gulp = require('gulp');
-
 var replace = require('gulp-replace');
-
 var gulpif = require('gulp-if');
-
 var exec = require('child_process').exec;
-
 var srcFiles = [
   './src/**/*.less'
 ];
@@ -43,13 +39,12 @@ gulp.task('doublepx', function(done){
     .pipe(gulp.dest('./src'));
   done();
 });
-
 gulp.task('default', ['doublepx']);
 ```
-* 后续新的样式值都写成跟视觉稿（sketch）上标注的值一样即可。
-* `webpack.config.js`脚本新增`pxtorem`配置：
+* 随后新的样式值都写成和视觉稿上标注的值（视觉稿标注一般以设备物理点为单位，像 iPhone6 屏幕 750 的宽度）一样即可。
+* 对于使用 webpack 的项目，在`webpack.config.js`里新增`pxtorem`配置、代码如下：
 
-```
+```js
   const pxtorem = require('postcss-pxtorem');
   webpackConfig.postcss.push(pxtorem({
     rootValue: 100,
@@ -57,4 +52,4 @@ gulp.task('default', ['doublepx']);
   }));
 ```
 
-* 相关依赖请自行npm install。
+* 至此，高清方案设置完毕（过程中相关依赖请自行`npm install`）。
