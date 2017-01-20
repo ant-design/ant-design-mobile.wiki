@@ -27,3 +27,11 @@
    -webkit-overflow-scrolling: touch;
 }
 ```
+
+## [Web] Icon显示不正常/字体加载失败
+
+现象: 各种Icon显示不正常，console里有字体请求的报错。   
+原因: 某些域名请求被Bock: [ref](https://github.com/ant-design/ant-design/issues/1070)
+
+#### 解决方法
+本地部署iconfont文件, 参考： https://github.com/ant-design/antd-init/tree/master/examples/local-iconfont
