@@ -1,3 +1,6 @@
+## 何为高清
+高清就是在高清屏的手机上，`1px`实际显示的物理像素不为1，到时页面显示是会有1px的像素偏差，尤其是边框，比较影响页面的显示效果
+
 * 用脚本设置 html 的 viewport （**不要再写 html meta 标签去设置 viewport**）：在 html > head 里
 ```html
 <!DOCTYPE html>
