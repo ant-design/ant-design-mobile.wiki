@@ -35,3 +35,11 @@
 
 #### 解决方法
 本地部署iconfont文件, 参考： https://github.com/ant-design/antd-init/tree/master/examples/local-iconfont
+
+## [Web] css transform with fixed element
+
+现象：当元素设置 “position: fixed” 时，其父元素有 css transform 属性时，fixed 失效   
+原因：这是浏览器正常渲染机制，[详细见此](http://stackoverflow.com/questions/35596475/position-fixed-not-woking-when-parent-has-the-transform-css-property)
+
+影响组件 Tabs , 解决办法：[参考此处](https://github.com/ant-design/ant-design-mobile/issues/677)，
+animate 设置为 false 或动画结束后把 transform 设回 none .
