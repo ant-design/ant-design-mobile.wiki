@@ -43,3 +43,7 @@
 
 影响组件 Tabs , 解决办法：[参考此处](https://github.com/ant-design/ant-design-mobile/issues/677)，
 animate 设置为 false 或动画结束后把 transform 设回 none .
+
+## [Web] flex-wrap 在Android 2.1 - Android 4.3兼容性问题
+
+Android 2.1 - Android 4.3 不支持 flex-wrap: wrap 换行，也不支持 display: -webkit-box 的 -webkit-box-lines: multiple; 换行，所以需要自己实现这个效果。（[#894](https://github.com/ant-design/ant-design-mobile/issues/894)）
