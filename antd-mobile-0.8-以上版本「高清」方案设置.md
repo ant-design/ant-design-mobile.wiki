@@ -56,3 +56,8 @@ gulp.task('default', ['doublepx']);
 ```
 
 * 至此，高清方案设置完毕（过程中相关依赖请自行`npm install`）。
+
+* 异常排查：通常以iPhone6模拟器为基准，查看`document.documentElement.clientWidth`（浏览器渲染出来的网页宽度），
+  * 如果是750，则代表高清方案设置成功，
+  * 如果是350，代表可能写死了meta标签，
+  * 如果是980附近，代表没有生成meta标签也没有写死meta标签，按照PC浏览器来渲染网页宽度
