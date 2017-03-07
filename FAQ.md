@@ -1,3 +1,21 @@
+## touchable and ghost clicks
+
+为了能灵活和精细地控制各个组件的点击反馈效果，我们参考 react-native 的 responder 系统状态机实现、抽出了单独的点击事件控制库 [touchable](https://github.com/react-component/touchable)，此实现类似 RN 主要提供了`onPress`/`onPressIn`/`onPressOut`/`onLongPress`等常见的接口和实现，此外主要增加了`activeStyle`/`activeClassName`来处理组件的点击反馈状态变化。但注意 touchable 并没有实现类似 [fastclick](https://github.com/ftlabs/fastclick) 的功能。
+
+移动端上事件系统比较复杂，特别是关于“点击事件”的做法，可选的方案也比较多、简要介绍如下：
+
+- 可以全部用 touch 事件，有点理想化的方案、有如下问题：
+	- 比如 touchstart 事件触发太快，会影响部分手势库的行为。
+	- 在一些滚动容器里，需要阻止 touch 事件的默认行为，从而影响其他正常事件的触发。
+	- touchend 事件用的场合比较广，但也可能引起潜在的一些问题。
+- 可以全部用 click 事件，也有一些问题、但好处更多些：
+	- 老的浏览器会有 300ms 左右的点击延迟问题，但新的 iOS/Android 系统浏览器在设置禁止页面缩放时，已经不再有延迟问题。
+	- 组件可以在 mobile/pc 环境无缝兼容。
+
+所以，我们的组件都默认使用了`click`事件，并且使用 [fastclick](https://github.com/ftlabs/fastclick) 来兼容处理部分浏览器的 300ms 延迟问题，以及在 touch 事件和 click 事件混用时会引起的点击穿透(ghost clicks)问题。
+
+> 关于点击穿透问题，目前认为 fastclick 是最好的解决方案（建议仔细阅读源码或相关文章分析）
+
 ## [iOS] fixed bug
 现象: Modal 中使用 input, 当 input focus 时 Modal 位置错位。  
 原因: iOS position fixed元素在键盘唤起时，fixed 将会失效，这时如果屏幕高度大于一屏，fixed 元素也会跟着主体内容滚动。
