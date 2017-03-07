@@ -1,4 +1,4 @@
-## touchable and ghost clicks
+## [Web] touchable and ghost clicks
 
 为了能灵活和精细地控制各个组件的点击反馈效果，我们参考 react-native 的 responder 系统状态机实现、抽出了单独的点击事件控制库 [touchable](https://github.com/react-component/touchable)，此实现类似 RN 主要提供了`onPress`/`onPressIn`/`onPressOut`/`onLongPress`等常见的接口和实现，此外主要增加了`activeStyle`/`activeClassName`来处理组件的点击反馈状态变化。但注意 touchable 并没有实现类似 [fastclick](https://github.com/ftlabs/fastclick) 的功能。
 
@@ -16,7 +16,7 @@
 
 > 关于点击穿透问题，目前认为 fastclick 是最好的解决方案（建议仔细阅读源码或相关文章分析）
 
-## [iOS] fixed bug
+## [Web-iOS] fixed bug
 现象: Modal 中使用 input, 当 input focus 时 Modal 位置错位。  
 原因: iOS position fixed元素在键盘唤起时，fixed 将会失效，这时如果屏幕高度大于一屏，fixed 元素也会跟着主体内容滚动。
 
