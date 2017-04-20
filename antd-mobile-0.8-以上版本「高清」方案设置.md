@@ -55,7 +55,7 @@ gulp.task('default', ['doublepx']);
   }));
 ```
 
-* 至此，高清方案设置完毕（过程中相关依赖请自行`npm install`）。
+* 至此，高清方案设置完毕（过程中相关依赖请自行`npm install`）。..
 
 * 异常排查：通常以iPhone6模拟器为基准，查看`document.documentElement.clientWidth`（浏览器渲染出来的网页宽度），
   * 如果是750，则代表高清方案设置成功，接下来就是webpack的设置。
