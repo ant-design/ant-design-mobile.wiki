@@ -1,3 +1,8 @@
+## antd-mobile 设计规范基础约定
+ * 开发中使用px为css单位，build后根据`1rem=100px`（dpr=2的情况下）换算成rem单位。
+ * 建议不太了解`viewport`设置的同学，进一步阅读[viewport设置](https://github.com/ant-design/ant-design-mobile/wiki/viewport详解)。
+ * antd-mobile规范使用`flex`布局，意味着一般组件不设置具体的宽度值。不做`media query`等样式设置。
+ * 视觉设计不使用同比例放大模式，即任何设备不管宽度多少，组件的高度都设计为同一个值，例如标准`Button`的高度一直都是`0.84rem`。
 ## 何为高清
 高清就是在高清屏的手机上，`1px`实际显示的物理像素不为1，到时页面显示是会有1px的像素偏差，尤其是边框，比较影响页面的显示效果
 
