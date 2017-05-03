@@ -1,4 +1,4 @@
-Welcome to the ant-design-mobile wiki!
+Welcome to the ant-design-mobile wiki! Please check our [homepage](https://mobile.ant.design).
 
 <p align="center">
   <a href="https://mobile.ant.design">
