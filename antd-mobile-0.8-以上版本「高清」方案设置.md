@@ -80,6 +80,6 @@ if ((/android/i).test(navigator.userAgent) || (/iphone|ipad/i).test(navigator.us
     isMobile = true;
   }
 }
-DPR: isMobile ? window.devicePixelRatio || 1 : 1,
+DPR = isMobile ? (window.devicePixelRatio || 1) : 1,
 ```
 以上的代码读取当前网页设置的meta信息，如果有设置，且initial-scale不等于1，则认为该设备执行了高清渲染，否则，认为当前网页的DPR设置为了1，即此次渲染没有执行高清方案。
