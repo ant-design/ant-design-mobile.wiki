@@ -66,3 +66,20 @@ gulp.task('default', ['doublepx']);
   * 如果是750，则代表高清方案设置成功，接下来就是webpack的设置。
   * 如果是350，代表可能写死了meta标签，请先完成动态设置viewport这一步。
   * 如果是980左右，代表没有生成meta标签也没有写死meta标签，按照PC浏览器来渲染网页宽度。请先完成动态设置viewport这一步。
+
+## 内联样式如何获取正确的DPR。
+  一般情况下，内联样式仅需要直接将px单位换算成rem单位进行设置，即可正确渲染。
+  在一些几特殊的场景下，例如需要渲染echart图表，这个时候样式的单位只能是px。这是可以取当前设备渲染后的真实的缩放比例，来设置一个常量，例如DPR。然后对样式进行赋值时做一下倍乘即可。
+
+```
+let isMobile = false;
+if ((/android/i).test(navigator.userAgent) || (/iphone|ipad/i).test(navigator.userAgent)) {
+  const meta = document.querySelector('meta[name="viewport"]');
+  const content = (meta as any).content;
+  if (!(/initial-scale=1,/g.test(content))) {
+    isMobile = true;
+  }
+}
+DPR: isMobile ? window.devicePixelRatio || 1 : 1,
+```
+以上的代码读取当前网页设置的meta信息，如果有设置，且initial-scale不等于1，则认为该设备执行了高清渲染，否则，认为当前网页的DPR设置为了1，即此次渲染没有执行高清方案。
