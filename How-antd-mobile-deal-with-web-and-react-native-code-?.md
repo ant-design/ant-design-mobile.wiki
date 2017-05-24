@@ -32,8 +32,8 @@ resolve: {
 },
 ```
 
-- If you use antd-mobile for react-native, then you do not need any special resolve configration, the `.js` file is default extension name is browser and nodejs world.
+- If you use antd-mobile for react-native, then you do not need any special resolve configration, the `.js` file is default extension name both in browser and nodejs world.
 
 ## what about `babel-plugin-import` ?
 
-see https://github.com/ant-design/babel-plugin-import#example, it's just for on demand loading， which is great for reduce your bundle size.
+see https://github.com/ant-design/babel-plugin-import#example, it's just for on demand require， which is great for reduce your bundle size.
