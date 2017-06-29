@@ -15,12 +15,11 @@
 
 ## 新项目设置方法
 
-- 1. 在自己的 html 最开始引入 [viewport 设置脚本]
+### 1. 在自己的 html 最开始引入 [viewport 设置脚本]
 
-**请内联写到所有 css 引用之前, 否则部分安卓机有问题**
-
-[antm-viewport.js](https://gw.alipayobjects.com/os/rmsportal/dVgyohpfmDMFFeDasFns.js)
-[antm-viewport.min.js](https://gw.alipayobjects.com/os/rmsportal/uDTmsEBmTUVrpmCBozbm.js)
+* 请内联写到所有 css 引用之前, 否则部分安卓机有问题
+* [antm-viewport.js](https://gw.alipayobjects.com/os/rmsportal/dVgyohpfmDMFFeDasFns.js)
+* [antm-viewport.min.js](https://gw.alipayobjects.com/os/rmsportal/uDTmsEBmTUVrpmCBozbm.js)
 
 ```html
 <!DOCTYPE html>
@@ -33,10 +32,9 @@
 </html>
 ```
 
+### 2. 用户业务样式代码以 px 为单位，使用 postcss-pxtorem-plugin 转成 rem 单位
 
-- 2. 用户业务样式代码以 px 为单位，使用 postcss-pxtorem-plugin 转成 rem 单位
-
-* 对于使用 webpack 的项目，在`webpack.config.js`里新增`pxtorem`配置、代码如下：
+* 对于使用 webpack 的项目，在 `webpack.config.js` 里新增 `pxtorem` 配置:
 
 ```js
   // npm install postcss-pxtorem@^3.3.1 --save-dev
@@ -59,9 +57,7 @@
   * 如果是980左右，代表没有生成meta标签也没有写死meta标签，按照PC浏览器来渲染网页宽度。请先完成动态设置viewport这一步。
 
 
-## 旧项目迁移
-
-* 『新项目可以忽略这一部分内容』
+## 旧项目迁移(『新项目可以忽略这一部分内容』)
 
 在已有的未做类似高清方案的项目 less 文件中对 px 单位做 2 倍处理，可以使用 gulp 脚本（如果不是使用 gulp，则推荐使用 webpack，相应配置方法见下条），在 gulpfile.js 加入以下代码：
 
