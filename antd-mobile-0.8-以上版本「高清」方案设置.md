@@ -1,5 +1,5 @@
 ## antd-mobile 设计规范基础约定
- * antd-mobile less 源码采用 `px` 为单位，构建为 css 时根据 根据 `1rem=100px` 换算成 `rem` 单位。
+ * antd-mobile less 源码采用 `px` 为单位，构建为 css 时根据 `1rem=100px` 换算成 `rem` 单位。
  * antd-mobile 内部使用 `flex` 布局，意味着一般组件不设置具体的宽度值。不做 `media query` 等样式设置。
  * antd-mobile 组件高度 不使用同比例放大模式，即不管设备宽度多少，组件的高度都设计为同一个值，例如标准 `Button` 的高度一直都是 `0.84rem`。
 
