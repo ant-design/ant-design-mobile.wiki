@@ -1,17 +1,26 @@
+## 背景介绍
 
-> antd-mobile 设计规范基础约定
-> * antd-mobile less 源码采用 `px` 为单位，构建为 css 时根据 `1rem=100px` 换算成 `rem` 单位。
-> * antd-mobile 内部使用 `flex` 布局，意味着一般组件不设置具体的宽度值。不做 `media query` 等样式设置。
-> * antd-mobile 组件高度 不使用同比例放大模式，即不管设备宽度多少，组件的高度都设计为同一个值，例如标准 `Button` 的高度一直都是 `0.84rem`。
+- antd-mobile 自适应约定
+  * antd-mobile less 源码采用 `px` 为单位，构建为 css 时根据 `1rem=100px` 换算成 `rem` 单位。
+  * antd-mobile 内部使用 `flex` 布局，意味着一般组件不设置具体的宽度值。不做 `media query` 等样式设置。
+  * antd-mobile 组件高度 不使用同比例放大模式，即不管设备宽度多少，组件的高度都固定为同一个值，例如标准 `Button` 的高度一直都是 `0.84rem`。
 
-> 何为高清
-> * 高清就是在高清屏的手机上，`1px` 实际显示的物理像素不为1。
+- 何为高清
+  * 高清就是在高清屏的手机上，`1px` 实际显示的物理像素不为1。
 
-## viewport 设置
+- viewport 设置
   * antd-mobile css 以 rem 为单位，则要求对 html font-size 进行动态设置
   * 用脚本设置 html 的 viewport （**不要再写 html meta 标签去设置 viewport**）：在 html.head 里
+  * 不太了解 `viewport` 设置的同学，可进一步阅读 [viewport设置](https://github.com/ant-design/ant-design-mobile/wiki/viewport详解)。
 
->  不太了解 `viewport` 设置的同学，可进一步阅读 [viewport设置](https://github.com/ant-design/ant-design-mobile/wiki/viewport详解)。
+## 新项目设置方法
+
+- 1. 在自己的 html 最开始引入 [viewport 设置脚本]
+
+**请内联写到所有 css 引用之前, 否则部分安卓机有问题**
+
+[antm-viewport.js](https://gw.alipayobjects.com/os/rmsportal/dVgyohpfmDMFFeDasFns.js)
+[antm-viewport.min.js](https://gw.alipayobjects.com/os/rmsportal/uDTmsEBmTUVrpmCBozbm.js)
 
 ```html
 <!DOCTYPE html>
@@ -23,16 +32,9 @@
 <body></body>
 </html>
 ```
-拷贝引入以下高清方案脚本，**请内联写到所有 css 引用之前, 否则部分安卓机有问题**（此脚本内部称为flex高清模式，支持任意等比缩放、兼容性好）：
 
-```js
-!function(e){function t(a){if(i[a])return i[a].exports;var n=i[a]={exports:{},id:a,loaded:!1};return e[a].call(n.exports,n,n.exports,t),n.loaded=!0,n.exports}var i={};return t.m=e,t.c=i,t.p="",t(0)}([function(e,t){"use strict";Object.defineProperty(t,"__esModule",{value:!0});var i=window;t["default"]=i.flex=function(e,t){var a=e||100,n=t||1,r=i.document,o=navigator.userAgent,d=o.match(/Android[\S\s]+AppleWebkit\/(\d{3})/i),l=o.match(/U3\/((\d+|\.){5,})/i),c=l&&parseInt(l[1].split(".").join(""),10)>=80,p=navigator.appVersion.match(/(iphone|ipad|ipod)/gi),s=i.devicePixelRatio||1;p||d&&d[1]>534||c||(s=1);var u=1/s,m=r.querySelector('meta[name="viewport"]');m||(m=r.createElement("meta"),m.setAttribute("name","viewport"),r.head.appendChild(m)),m.setAttribute("content","width=device-width,user-scalable=no,initial-scale="+u+",maximum-scale="+u+",minimum-scale="+u),r.documentElement.style.fontSize=a/2*s*n+"px"},e.exports=t["default"]}]);
-flex(100, 1);
-```
 
-附未压缩的[源码链接](https://os.alipayobjects.com/rmsportal/XKeZwTvyfsCqhRfcVIAY.js)
-
-## 用户代码以 px 为单位，建议使用 postcss, px-to-rem plugin 转成 rem 单位
+- 2. 用户业务样式代码以 px 为单位，使用 postcss-pxtorem-plugin 转成 rem 单位
 
 * 对于使用 webpack 的项目，在`webpack.config.js`里新增`pxtorem`配置、代码如下：
 
