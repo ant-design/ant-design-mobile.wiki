@@ -26,7 +26,7 @@
 <head>
  <meta charset="utf-8" />
  <title>title</title>
- <script src="https://os.alipayobjects.com/rmsportal/XKeZwTvyfsCqhRfcVIAY.js"></script>
+ <script src="path/to/antm-viewport.min.js"></script>
 </head>
 <body></body>
 </html>
