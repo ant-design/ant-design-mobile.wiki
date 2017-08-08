@@ -65,3 +65,7 @@ animate 设置为 false 或动画结束后把 transform 设回 none .
 ## [Web] flex-wrap 在Android 2.1 - Android 4.3兼容性问题
 
 Android 2.1 - Android 4.3 不支持 flex-wrap: wrap 换行，也不支持 display: -webkit-box 的 -webkit-box-lines: multiple; 换行，所以需要自己实现这个效果。（[#894](https://github.com/ant-design/ant-design-mobile/issues/894)）
+
+## [Web] 为什么我的字体那么大？！
+
+因为您没有按照文档设置高清方案：https://github.com/ant-design/ant-design-mobile/wiki/antd-mobile-0.8-%E4%BB%A5%E4%B8%8A%E7%89%88%E6%9C%AC%E3%80%8C%E9%AB%98%E6%B8%85%E3%80%8D%E6%96%B9%E6%A1%88%E8%AE%BE%E7%BD%AE
