@@ -8,6 +8,6 @@ Welcome to the ant-design-mobile wiki! Please check our [homepage](https://mobil
 
 ### Owners
 - 网站：@benjycui @paranoidjk @warmhug @silentcloud
-- @paranoidjk  `Checkbox` `Flex` `ImagePicker` `InputItem` `List` `Menu` `Radio` `SearchBar` `TextareaItem`
-- @silentcloud  `ActivityIndicator` `Card` `Icon` `Modal` `NoticeBar` `SegmentedControl` `Slider` `Stepper` `Steps` `SwipeAction` `Switch` `TabBar` `Table` `Tabs` `Tag` `Toast` `Carousel`
+- @paranoidjk  `Checkbox` `Flex` `ImagePicker` `InputItem` `List` `Menu` `Radio` `SearchBar` `Tabs`
+- @silentcloud  `ActivityIndicator` `Card` `Icon` `Modal` `NoticeBar` `SegmentedControl` `Slider` `Stepper` `Steps` `SwipeAction` `Switch` `TabBar` `Table`  `Tag` `Toast` `Carousel` `TextareaItem`
 - @warmhug  `ActionSheet` `Accordion` `Badge` `Button` `DatePicker` `Drawer` `Grid` `ListView` `NavBar` `Pagination` `Picker` `Popover` `Popup` `Progress` `RefreshControl` `Result`
