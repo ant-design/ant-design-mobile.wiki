@@ -17,10 +17,9 @@
 
 ### 1. 在自己的 html 最开始引入 [viewport 设置脚本]
 
-* 请内联写到所有 css 引用之前, 否则部分安卓机有问题
-* [antm-viewport.min.js](https://gw.alipayobjects.com/os/rmsportal/uDTmsEBmTUVrpmCBozbm.js)
+* 请内联 [antm-viewport.min.js](https://gw.alipayobjects.com/os/rmsportal/uDTmsEBmTUVrpmCBozbm.js) 写到所有 css 引用之前, 否则部分安卓机有问题
 
-> 未压缩源码：[@link](https://gw.alipayobjects.com/os/rmsportal/dVgyohpfmDMFFeDasFns.js), es6 语法，仅供阅读，请勿引用。
+> 附：未压缩源码：[@link](https://gw.alipayobjects.com/os/rmsportal/dVgyohpfmDMFFeDasFns.js), es6 语法，仅供阅读，请勿引用。
 
 ```html
 <!DOCTYPE html>
