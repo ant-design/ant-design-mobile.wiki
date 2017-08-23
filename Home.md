@@ -8,6 +8,7 @@ Welcome to the ant-design-mobile wiki! Please check our [homepage](https://mobil
 
 ### Owners
 - Site：@paranoidjk
-- @paranoidjk  `Checkbox` `Flex` `ImagePicker` `InputItem` `List` `Menu` `Radio` `SearchBar` `Tabs` `Grid` `Pagination` `Picker` `Slider` `Toast`
+- @paranoidjk  Flex ImagePicker InputItem Menu Radio SearchBar Grid Pagination Picker Slider Toast
 - @silentcloud  `ActivityIndicator` `Card` `Icon` `Modal` `NoticeBar` `SegmentedControl` `Stepper` `Steps` `SwipeAction` `Switch` `TabBar` `Table`  `Tag`  `Carousel` `TextareaItem`
 - @warmhug  `ActionSheet` `Accordion` `Badge` `Button` `DatePicker` `Drawer` `ListView` `NavBar` `Popover` `Popup` `Progress` `RefreshControl` `Result`
+- @zhang740 `Calendar` `Tabs` `TabBar` `List` `ListView` `RefreshControl` `Tag` `Card` `Checkbox` `Badge`
