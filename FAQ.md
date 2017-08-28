@@ -1,3 +1,7 @@
+## [Web] Android webview ImagePicker 不能选择图片问题
+
+使用 ImagePicker 不能选择图片（Android），可能需要 naitve 端来解决，具体参看：http://www.cnblogs.com/nmdzwps/p/5841509.html
+
 ## [Web] touchable and ghost clicks
 
 为了能灵活和精细地控制各个组件的点击反馈效果，我们参考 react-native 的 responder 系统状态机实现、抽出了单独的点击事件控制库 [touchable](https://github.com/react-component/touchable)，此实现类似 RN 主要提供了`onPress`/`onPressIn`/`onPressOut`/`onLongPress`等常见的接口和实现，此外主要增加了`activeStyle`/`activeClassName`来处理组件的点击反馈状态变化。但注意 touchable 并没有实现类似 [fastclick](https://github.com/ftlabs/fastclick) 的功能。
