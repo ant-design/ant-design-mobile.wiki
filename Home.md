@@ -7,9 +7,15 @@ Welcome to the ant-design-mobile wiki! Please check our [homepage](https://mobil
 </p>
 
 ### Owners
-- Site：@paranoidjk
-- @paranoidjk  `Flex` `InputItem` `Menu` `Radio` `SearchBar` `Grid` `Pagination` `Picker` `Slider` `Toast` `Icon`
-- @silentcloud   `ActivityIndicator` `ImagePicker` `Modal` `NoticeBar` `SegmentedControl` `Stepper` `Steps` `SwipeAction` `Switch` 
-  `Carousel` `TextareaItem`
-- @warmhug   `ActionSheet` `Accordion` `Button` `DatePicker` `Drawer` `NavBar` `Popover` `Popup` `Progress` `Result`
-- @zhang740 `Calendar` `Tabs` `TabBar` `List` `ListView` `RefreshControl` `Tag` `Card` `Checkbox` `Badge`
+
+- Site：@zhang740 @paranoidjk @warmhug
+- @paranoidjk @zhang740 (表单列表类) 
+    - `Icon` `Flex` `Grid` `List` `InputItem` `TextareaItem` `Checkbox` `Radio` `Switch` `ImagePicker` `Carousel` `Menu` `Pagination` `SearchBar` `Slider` `Stepper` `Steps`
+- @zhang740 @warmhug (富交互类) 
+    - `Calendar` `Tabs` `TabBar` `Picker` `DatePicker` `Tag`
+- @silentcloud @zhang740 @warmhug (弹窗类) 
+    - `ActivityIndicator` `Modal` `Toast` `NoticeBar` `SegmentedControl` `SwipeAction` `Popover`
+- @warmhug @zhang740 (综合/杂项) 
+    - `ListView` `ActionSheet` `Accordion` `Button` `Drawer` `Progress` `Badge` `NavBar` `Card` `Result`
+
+注：名字从左到右，第一责任(owner)、第二责任(协助修改/review)、第三责任(review)
