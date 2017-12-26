@@ -1,3 +1,6 @@
+## [Web][Top] Preact 问题汇总
+- https://github.com/ant-design/ant-design-mobile/issues/1839
+
 ## [Web] Android webview ImagePicker 不能选择图片问题
 
 使用 ImagePicker 不能选择图片（Android），可能需要 naitve 端来解决，具体参看：http://www.cnblogs.com/nmdzwps/p/5841509.html
