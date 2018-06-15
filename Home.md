@@ -18,25 +18,13 @@ Welcome to the ant-design-mobile wiki! Please check our [homepage](https://mobil
 
 ### Owners
 
-> 新负责人
-
-* 财富组：@玄皇(likezero) @索丘(zengyue) 
-    * Carousel Calendar Modal Toast Popover Grid /  Steps NoticeBar SwipeAction ActionSheet / Badge NavBar Card Result 
-* 保险组：@乘五(kgtong) @祎远(micooz)
-    * InputItem TextareaItem ListView Button PullToRefresh List / Icon Checkbox Radio Switch / Accordion Drawer Progress 
-* 微贷组：@无延(doxiaodong) @风末(skidxjq)  圆非(@ziluo)
+* 圆非(@ziluo) 无延(@doxiaodong) 风末(@skidxjq)
     * Picker DatePicker Tabs TabBar SearchBar Stepper / ImagePicker Menu Pagination Slider / Flex Tag ActivityIndicator SegmentedControl
+* 乘五(@kgtong) 祎远(@micooz)
+    * InputItem TextareaItem ListView Button PullToRefresh List / Icon Checkbox Radio Switch / Accordion Drawer Progress 
+* 玄皇(@likezero) 索丘(@zengyue) 
+    * Carousel Calendar Modal Toast Popover Grid /  Steps NoticeBar SwipeAction ActionSheet / Badge NavBar Card Result 
 
 注：名字从左到右，第一责任(owner)、第二责任(协助修改/review)、第三责任(review)
 
----
-> old todos: del
-- Site：@zhang740 @paranoidjk @warmhug
-- @paranoidjk @zhang740 (表单列表类) 
-    - `Icon` `Flex` `Grid` `List` `InputItem` `TextareaItem` `Checkbox` `Radio` `Switch` `ImagePicker` `Carousel` `Menu` `Pagination` `SearchBar` `Slider` `Stepper` `Steps`
-- @zhang740 @warmhug (富交互类) 
-    - `Calendar` `Tabs` `TabBar` `Picker` `DatePicker` `Tag`
-- @silentcloud @zhang740 @warmhug (弹窗类) 
-    - `ActivityIndicator` `Modal` `Toast` `NoticeBar` `SegmentedControl` `SwipeAction` `Popover`
-- @warmhug @zhang740 (综合/杂项) 
-    - `ListView` `ActionSheet` `Accordion` `Button` `Drawer` `Progress` `Badge` `NavBar` `Card` `Result`
+> Old owners are: @warmhug @paranoidjk @zhang740 @silentcloud
